@@ -24,3 +24,19 @@ Built in October–November 2022 by Mir Oliul Pasha Taj and Md. Rajibul Haseen.
 
 ## My part
 UI and UX design of the app screens, the user flow, and the pitch.
+
+## Presentations
+- [Project presentation (PDF, 13 pages)](docs/selai-apa-presentation.pdf)
+- [bdapps National Hackathon 2022 gala round presentation (PDF)](docs/selai-apa-gala-round-presentation.pdf): the team slide with photos was removed.
+
+## More screens
+| Store | Store | Product order |
+|---|---|---|
+| ![](images/store-2.png) | ![](images/store-3.png) | ![](images/product-order-1.png) |
+
+| Product order | Filter | Self improvement |
+|---|---|---|
+| ![](images/product-order-2.png) | ![](images/filter.png) | ![](images/self-improvement.png) |
+
+## User flow
+![User flow](images/user-flow.png)
