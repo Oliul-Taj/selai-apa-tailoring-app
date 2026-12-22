@@ -1,40 +1,54 @@
 # Selai Apa (সেলাই আপা): Tailoring App Concept
 
-Selai Apa is an app concept for the tailoring trade in Bangladesh. Finding a good tailor in a new area is mostly word of mouth, and small tailors have no easy way to show their work. The app puts tailors and customers on one platform: customers find nearby shops on a map, see their portfolios and ratings, order stitching, and track the order. We built it for the bdapps National Hackathon 2022, where it reached the Gala round and placed 12th of 450 teams.
+![bdapps National Hackathon 2022](https://img.shields.io/badge/bdapps%20National%20Hackathon%202022-12th%20of%20450-0a66c2)
+![Type](https://img.shields.io/badge/Type-UI%2FUX%20Showcase-orange)
+![Status](https://img.shields.io/badge/Status-Open%20to%20Collaboration-2e7d32)
 
-Built in October–November 2022 by Mir Oliul Pasha Taj and Md. Rajibul Haseen.
+Selai Apa is an app concept for the tailoring trade in Bangladesh. Finding a reliable tailor in a new area mostly depends on word of mouth, and small tailors have no simple way to display past work. The app brings tailors and customers onto one platform: customers locate nearby shops on a map, browse portfolios and ratings, order stitching, and track delivery.
+
+Built in October–November 2022 by Mir Oliul Pasha Taj and Md. Rajibul Haseen for the bdapps National Hackathon 2022 (Gala round, 12th of 450 teams).
 
 Open to collaboration on Selai Apa. Get in touch through my [GitHub profile](https://github.com/Oliul-Taj) if you'd like to work on it.
 
-<p><img src="images/logo.jpg" width="160"></p>
-
-## Screens
-| Login | Explore | Map | Store |
-|---|---|---|---|
-| ![](images/login.png) | ![](images/explore.png) | ![](images/map.png) | ![](images/store.png) |
-
-| Shop portfolio | Product | Cart | Rating |
-|---|---|---|---|
-| ![](images/shop-portfolio.png) | ![](images/product.png) | ![](images/cart.png) | ![](images/rating.png) |
+<p align="center">
+  <img src="assets/logo.jpg" width="180" alt="Selai Apa logo">
+</p>
 
 ## Features
-- Find tailor shops nearby, with ratings from other customers
-- Shop portfolios with photos of past work
-- Categories (salwar kameez, blouse, bridal, kids) and filters
-- Order, measurements, delivery or pickup, and price shown up front
-- Rating for both the dress and the delivery
+- Locate nearby tailor shops on a map with customer ratings
+- Browse shop portfolios with photos of previous stitching work
+- Filter by garment category (salwar kameez, blouse, bridal, kids)
+- Place orders with measurements, upfront pricing, and pickup or delivery options
+- Separate ratings for dress quality and delivery
 
 ## My part
-UI and UX design of the app screens, the user flow, and the pitch.
+UI and UX design of the app screens, user flow, and hackathon pitch.
 
-## More screens
-| Store | Store | Product order |
-|---|---|---|
-| ![](images/store-2.png) | ![](images/store-3.png) | ![](images/product-order-1.png) |
+## App screens
+| Login | Registration | Explore | Map |
+|---|---|---|---|
+| ![](assets/screens/login.png) | ![](assets/screens/registration.png) | ![](assets/screens/explore.png) | ![](assets/screens/map.png) |
 
-| Product order | Filter | Self improvement |
+| Store | Shop portfolio | Product | Cart |
+|---|---|---|---|
+| ![](assets/screens/store.png) | ![](assets/screens/shop-portfolio.png) | ![](assets/screens/product.png) | ![](assets/screens/cart.png) |
+
+| Store view 2 | Store view 3 | Product order 1 | Product order 2 |
+|---|---|---|---|
+| ![](assets/screens/store-2.png) | ![](assets/screens/store-3.png) | ![](assets/screens/product-order-1.png) | ![](assets/screens/product-order-2.png) |
+
+| Filter | Rating | Self improvement |
 |---|---|---|
-| ![](images/product-order-2.png) | ![](images/filter.png) | ![](images/self-improvement.png) |
+| ![](assets/screens/filter.png) | ![](assets/screens/rating.png) | ![](assets/screens/self-improvement.png) |
 
 ## User flow
-![User flow](images/user-flow.png)
+![User flow](assets/user-flow.png)
+
+## Repository structure
+```text
+├── assets/
+│   ├── logo.jpg                 # App logo
+│   ├── user-flow.png            # End-to-end user flow diagram
+│   └── screens/                 # 15 UI/UX prototype screens
+└── README.md
+```
