@@ -4,6 +4,8 @@ Selai Apa is an app concept for the tailoring trade in Bangladesh. Finding a goo
 
 Built in October–November 2022 by Mir Oliul Pasha Taj and Md. Rajibul Haseen.
 
+Open to collaboration on Selai Apa. Get in touch through my [GitHub profile](https://github.com/Oliul-Taj) if you'd like to work on it.
+
 <p><img src="images/logo.jpg" width="160"></p>
 
 ## Screens
@@ -24,10 +26,6 @@ Built in October–November 2022 by Mir Oliul Pasha Taj and Md. Rajibul Haseen.
 
 ## My part
 UI and UX design of the app screens, the user flow, and the pitch.
-
-## Presentations
-- [Project presentation (PDF, 13 pages)](docs/selai-apa-presentation.pdf)
-- [bdapps National Hackathon 2022 gala round presentation (PDF)](docs/selai-apa-gala-round-presentation.pdf): the team slide with photos was removed.
 
 ## More screens
 | Store | Store | Product order |
