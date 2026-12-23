@@ -6,7 +6,7 @@
 
 Selai Apa is an app concept for the tailoring trade in Bangladesh. Finding a reliable tailor in a new area mostly depends on word of mouth, and small tailors have no simple way to display past work. The app brings tailors and customers onto one platform: customers locate nearby shops on a map, browse portfolios and ratings, order stitching, and track delivery.
 
-Built in October–November 2022 by Mir Oliul Pasha Taj and Md. Rajibul Haseen for the bdapps National Hackathon 2022 (Gala round, 12th of 450 teams).
+Built in October–November 2022 by Mir Oliul Pasha Taj and Md. Rajibul Haseen for the bdapps National Hackathon 2022 (Gala round, 12th of 450 teams). [Certificate](https://github.com/Oliul-Taj/Oliul-Taj/blob/main/certificates/competitive/2022-bdapps-national-hackathon-finalist.jpg)
 
 Open to collaboration on Selai Apa. Get in touch through my [GitHub profile](https://github.com/Oliul-Taj) if you'd like to work on it.
 
