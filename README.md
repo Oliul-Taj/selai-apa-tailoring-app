@@ -59,6 +59,7 @@ UI and UX design of the app screens, user flow, and hackathon pitch.
 ```text
 ├── assets/
 │   ├── selai-apa-logo.gif       # Animated stitched logo
+│   ├── selai-apa-icon.png       # Transparent app icon
 │   ├── logo.jpg                 # Original 2022 app logo
 │   ├── user-flow.png            # End-to-end user flow diagram
 │   └── screens/                 # 15 UI/UX prototype screens

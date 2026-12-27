@@ -1,5 +1,9 @@
 # Selai Apa (সেলাই আপা) v2
 
+<p align="center">
+  <img src="../assets/selai-apa-logo.gif" width="240" alt="Selai Apa logo">
+</p>
+
 Managed tailoring: fixed prices, saved measurements, bag-tag tracking, photo quality check and escrowed payouts. The 2022 mockups and APK are in `../v1/`. Scope and design: [DEVELOPMENT_PLAN.md](./DEVELOPMENT_PLAN.md).
 
 ## Run

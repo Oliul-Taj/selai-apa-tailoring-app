@@ -1,11 +1,11 @@
 // App shell: network first with cache fallback. Hashed assets: cache first. API calls are never cached here.
-const CACHE = "selaiapa-v2-shell-1";
+const CACHE = "selaiapa-v2-shell-2";
 // Hashed file names are read from the page itself, so the very first visit already works offline.
 async function precache() {
   const cache = await caches.open(CACHE);
   const html = await (await fetch("/", { cache: "no-store" })).text();
   const assets = [...html.matchAll(/(?:src|href)="(\/assets\/[^"]+)"/g)].map((m) => m[1]);
-  await cache.addAll(["/", "/manifest.webmanifest", "/icon.svg", ...assets]);
+  await cache.addAll(["/", "/manifest.webmanifest", "/selai-apa-icon.png", ...assets]);
 }
 self.addEventListener("install", (e) => { e.waitUntil(precache()); self.skipWaiting(); });
 self.addEventListener("activate", (e) => {
