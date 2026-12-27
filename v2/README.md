@@ -1,0 +1,37 @@
+# Selai Apa (সেলাই আপা) v2
+
+Managed tailoring: fixed prices, saved measurements, bag-tag tracking, photo quality check and escrowed payouts. The 2022 mockups and APK are in `../v1/`. Scope and design: [DEVELOPMENT_PLAN.md](./DEVELOPMENT_PLAN.md).
+
+## Run
+
+```bash
+./setup.sh
+```
+
+Needs Python 3.11+, Node 20+ and internet. Every start installs fresh packages (a minute or two). Ctrl+C, or closing the terminal, stops the app and deletes the packages and download cache. Your database in `backend/data` is kept. Open http://127.0.0.1:5175 (API docs: http://127.0.0.1:8002/api/v1/docs).
+
+Demo accounts are in the sign-in window (password `SelaiV2!2026`).
+
+| Role | Email | Try this |
+|---|---|---|
+| Customer | customer@selaiapa.demo | Order a blouse, approve a delivered one, report a fit problem |
+| Workshop | tailor@selaiapa.demo | Accept a job, listen to the job card, add the finished photo |
+| Operations | ops@selaiapa.demo | Assign, print a bag tag, check quality, handle a fit ticket |
+
+One order through all three: order and pay as customer, assign as operations, work through it as the tailor, approve and deliver as operations, accept the fit as customer. The tailor's balance then goes up.
+
+## Test
+
+```bash
+# with the app running, in a second terminal
+(cd backend && .venv/bin/python -m pytest -q)
+(cd frontend && npm run build)
+```
+
+## Production
+
+`docker compose up --build` with `POSTGRES_PASSWORD`, `SELAI_JWT_SECRET`, `SELAI_FIELD_ENCRYPTION_KEY`, `SELAI_SIGNING_SECRET` (32+ characters each), and for the first run `SELAI_ADMIN_EMAIL` / `SELAI_ADMIN_PASSWORD`. Add workshops from the Team page, then set their garments under Workshops. Call `POST /api/v1/ops/release-due` hourly to close finished fit windows. Put HTTPS in front.
+
+Without the demo setting only cash on delivery can be completed: online payment needs a gateway first.
+
+**Back up `SELAI_FIELD_ENCRYPTION_KEY`.** Measurements, addresses and phone numbers cannot be read without it.

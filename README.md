@@ -11,8 +11,19 @@ Built in October–November 2022 by Mir Oliul Pasha Taj and Md. Rajibul Haseen f
 Open to collaboration on Selai Apa. Get in touch through my [GitHub profile](https://github.com/Oliul-Taj) if you'd like to work on it.
 
 <p align="center">
-  <img src="assets/logo.jpg" width="180" alt="Selai Apa logo">
+  <img src="assets/selai-apa-logo.gif" width="240" alt="Selai Apa logo">
 </p>
+
+## v2 Application (`v2/`)
+
+A full-stack v2 implementation is in [`v2/`](v2/): a FastAPI backend and React + TypeScript frontend for managed tailoring with fixed pricing, saved measurements, bag-tag tracking, photo quality checks, and escrowed payouts across Customer, Workshop, and Operations roles.
+
+```bash
+cd v2
+./setup.sh            # local dev run (or: docker compose up --build)
+```
+
+Details, demo roles, and architecture notes are in [`v2/README.md`](v2/README.md) and [`v2/DEVELOPMENT_PLAN.md`](v2/DEVELOPMENT_PLAN.md).
 
 ## Features
 - Locate nearby tailor shops on a map with customer ratings
@@ -47,8 +58,11 @@ UI and UX design of the app screens, user flow, and hackathon pitch.
 ## Repository structure
 ```text
 ├── assets/
-│   ├── logo.jpg                 # App logo
+│   ├── selai-apa-logo.gif       # Animated stitched logo
+│   ├── logo.jpg                 # Original 2022 app logo
 │   ├── user-flow.png            # End-to-end user flow diagram
 │   └── screens/                 # 15 UI/UX prototype screens
+├── v2/                          # FastAPI + React/TypeScript v2 application
+├── .github/workflows/           # CI workflow for v2
 └── README.md
 ```

@@ -1,0 +1,41 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { font-size: calc(100% * var(--text-scale, 1)); -webkit-text-size-adjust: 100%; }
+  body { @apply bg-bg text-ink font-sans antialiased; line-height: 1.55; margin: 0; }
+  h1, h2, h3 { @apply font-display; line-height: 1.25; text-wrap: balance; }
+  :lang(bn) { line-height: 1.7; }
+  :focus-visible { outline: 3px solid rgb(var(--focus)); outline-offset: 2px; border-radius: 6px; }
+  ::placeholder { color: rgb(var(--muted)); opacity: 1; }
+  dialog { color: inherit; }
+  dialog::backdrop { background: rgb(0 0 0 / 0.55); }
+  table { font-variant-numeric: tabular-nums; }
+}
+@layer components {
+  .card { @apply bg-surface border border-line rounded-card; }
+  .input { @apply w-full min-h-[46px] rounded-lg border border-muted/60 bg-surface px-3 py-2 text-base text-ink; }
+  .input:hover { @apply border-ink; }
+  .input[aria-invalid="true"] { @apply border-danger; border-width: 2px; }
+  .input:disabled { @apply bg-sunken text-muted; }
+  .toasts:popover-open { @apply fixed inset-x-3 bottom-20 top-auto m-0 flex w-auto flex-col items-center gap-2 overflow-visible border-0 bg-transparent p-0 lg:bottom-6; }
+  .skip { @apply absolute left-2 top-2 z-50 -translate-y-20 rounded bg-ink px-4 py-2 text-surface; }
+  .skip:focus { @apply translate-y-0; }
+}
+[data-motion="off"] *, [data-motion="off"] *::before { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+@media (prefers-reduced-motion: reduce) { *, *::before { animation: none !important; transition: none !important; } }
+@media print { .no-print { display: none !important; } body { background: #fff; color: #000; } }
+
+:root {
+  --font-body: "Noto Sans Bengali", system-ui, sans-serif;
+  --font-display: "Baloo Da 2", "Noto Sans Bengali", system-ui, sans-serif;
+  --font-mono: ui-monospace, Consolas, monospace;
+  --radius: 18px;
+  /* From the original logo: ink drawing with one deep crimson */
+  --bg: 250 247 248; --surface: 255 255 255; --sunken: 242 235 237; --ink: 28 20 23; --muted: 98 82 87;
+  --line: 226 214 217; --brand: 138 22 38; --on-brand: 255 255 255; --tint: 252 233 236; --accent: 250 204 72;
+  --ok: 20 104 66; --warn: 140 80 0; --danger: 176 24 24; --focus: 40 96 200;
+}
+[data-contrast="high"] { --bg: 255 255 255; --sunken: 240 240 240; --ink: 0 0 0; --muted: 40 40 40; --line: 90 90 90; --brand: 104 0 16; --danger: 140 0 0; --warn: 100 50 0; }
+.tape { background: repeating-linear-gradient(90deg, rgb(var(--ink)) 0 1.5px, transparent 1.5px 12px) 0 0 / 100% 7px no-repeat, repeating-linear-gradient(90deg, rgb(var(--ink)) 0 2px, transparent 2px 60px) 0 0 / 100% 13px no-repeat, rgb(var(--accent)); }
