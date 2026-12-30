@@ -14,6 +14,15 @@ Open to collaboration on Selai Apa. Get in touch through my [GitHub profile](htt
   <img src="assets/selai-apa-logo.gif" width="240" alt="Selai Apa logo">
 </p>
 
+## Status and comparison
+
+- **Status:** Concept and local `v2` full-stack prototype; not deployed to a public URL.
+- **Collaboration:** Collaboration is invited — open an issue or pull request, or reach out via my [GitHub profile](https://github.com/Oliul-Taj).
+- **Comparison:** Unlike B2B garment-manufacturing marketplaces such as [Sewport](https://www.sewport.com/) or generic retail apps, Selai Apa focuses on local neighbourhood tailors in Bangladesh with per-garment measurement validation, workshop weekly capacity checks, escrow ledger accounting, and QR order tracking.
+- **Measured benchmark:** Running `v2/backend/app/services/catalogue.py` (`quote` + `check_measurements`) via [`benchmarks/bench_catalogue.py`](benchmarks/bench_catalogue.py) evaluates 5,000 garment quotes and measurement validations in 24.51 ms (204.0k orders/s, 4.9 µs/order).
+
+![Selai Apa v2 catalogue benchmark](assets/benchmark-catalogue.png)
+
 ## v2 Application (`v2/`)
 
 A full-stack v2 implementation is in [`v2/`](v2/): a FastAPI backend and React + TypeScript frontend for managed tailoring with fixed pricing, saved measurements, bag-tag tracking, photo quality checks, and escrowed payouts across Customer, Workshop, and Operations roles.
