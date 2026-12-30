@@ -11,7 +11,7 @@ from sqlalchemy.orm import Session
 
 from app.core import audit
 from app.core.accounts import User
-from app.core.database import get_db, utcnow
+from app.core.database import get_db
 from app.core.files import path_of
 from app.core.security import roles
 from app.models import Order, OrderEvent, Review, Ticket, Workshop

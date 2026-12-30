@@ -146,7 +146,7 @@ def test_guards_in_the_workshop(client, login):
 
 
 def test_fit_ticket_paths(client, login):
-    c, t, o = login(C), login(T), login(O)
+    c, _, o = login(C), login(T), login(O)
     code, _ = to_delivered(client, login)
     r = client.post(f"{API}/orders/{code}/fit-problem", json={"areas": ["sleeve"], "note": "tight"}, headers=c).json()
     assert r["stage"] == "fit_issue"
